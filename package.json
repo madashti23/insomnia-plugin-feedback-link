@@ -1,5 +1,5 @@
 {
-  "name": "insomnia-plugin-feedback-link",
+  "name": "@madashti23/insomnia-plugin-feedback-link",
   "version": "1.0.0",
   "description": "Insomnia template tag that requests a feedback link and inserts it into a request.",
   "main": "index.js",

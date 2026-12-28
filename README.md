@@ -4,7 +4,7 @@ Insomnia template tag that requests a feedback link and inserts it into a reques
 
 ## Usage
 
-1. In Insomnia, open **Preferences > Plugins** and install `insomnia-plugin-feedback-link`.
+1. In Insomnia, open **Preferences > Plugins** and install `@madashti23/insomnia-plugin-feedback-link`.
 2. Add the **Feedback link** tag to a request where the link should appear.
 3. Fill in the fields:
    - **API key** — issued under **Settings > Integrations > API keys** in your feedback account.
