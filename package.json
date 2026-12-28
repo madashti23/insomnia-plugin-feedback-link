@@ -1,0 +1,49 @@
+{
+  "name": "insomnia-plugin-feedback-link",
+  "version": "1.0.0",
+  "description": "Insomnia template tag that requests a feedback link and inserts it into a request.",
+  "main": "index.js",
+  "license": "MIT",
+  "homepage": "https://rewuu.com",
+  "author": {
+    "name": "Mohammed Ali Dashti"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/madashti23/insomnia-plugin-feedback-link.git"
+  },
+  "bugs": {
+    "url": "https://github.com/madashti23/insomnia-plugin-feedback-link/issues"
+  },
+  "keywords": [
+    "insomnia-plugin",
+    "insomnia",
+    "feedback",
+    "template-tag"
+  ],
+  "files": [
+    "index.js",
+    "lib/",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "insomnia": {
+    "name": "feedback-link",
+    "displayName": "Feedback link",
+    "description": "Requests a feedback link and inserts it into the request.",
+    "images": {
+      "icon": "icon.svg"
+    },
+    "publisher": {
+      "name": "Mohammed Ali Dashti"
+    },
+    "unlisted": false
+  }
+}
